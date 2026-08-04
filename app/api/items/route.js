@@ -21,7 +21,7 @@ export async function GET() {
 // POST — create item
 export async function POST(request) {
     try {
-        console.log('POST called!')
+        console.log('POST method called!')
         await connectDB()
         const body = await request.json()
         console.log('Body:', body)
